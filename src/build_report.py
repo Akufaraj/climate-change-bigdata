@@ -1991,7 +1991,7 @@ def build_story(data: dict) -> list:
         ["Kode akuisisi, profiling, cleaning, integrasi, transformasi", "Selesai", "src/"],
         ["Tabel dan visualisasi EDA", "Selesai", "tables/; figures/"],
         ["Draf bagian Data dan Persiapan Data", "Selesai", "docs/draft_artikel_data.md"],
-        ["Release/tag GitHub tugas-2", "Selesai", "github.com/Akufaraj/climate-change-bigdata/tree/tugas-2"],
+        ["Release/tag GitHub tugas-2", "Selesai", "github.com/Akufaraj/climate-change-bigdata/releases/tag/tugas-2"],
     ]
     add_table(
         story,
