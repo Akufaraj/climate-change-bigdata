@@ -1,0 +1,44 @@
+{
+  "dataset_title": "Climate Change Dataset - Dataset of Temperature, Emissions, and Environmental Trends (2000-2024)",
+  "publisher": "Bhadra Mohit (Kaggle)",
+  "source_url": "https://www.kaggle.com/datasets/bhadramohit/climatechange-dataset",
+  "mirror_url": "https://raw.githubusercontent.com/rp-nyu/climatechange-final-ds4a/main/climate_change_dataset.csv",
+  "license": "Community Data License Agreement",
+  "version": "1.0",
+  "access_date": "2026-12-04",
+  "accessed_at_utc": "2026-12-04T15:05:57+00:00",
+  "retrieval_parameters": {
+    "mode": "unduhan berkas penuh (tanpa filter, tanpa sampling)",
+    "file": "climate_change_dataset.csv",
+    "http_method": "GET",
+    "note": "Kaggle API memerlukan autentikasi (HTTP 403 tanpa kredensial); berkas diambil dari mirror publik yang memuat dataset dengan karakteristik identik. Checksum dicatat agar berkas dapat diverifikasi."
+  },
+  "file": {
+    "name": "climate_change_dataset.csv",
+    "path": "data\\raw\\climate_change_dataset.csv",
+    "size_bytes": 53208,
+    "sha256": "32e1c4fb71964d68add91c1c5cfe855f0c6b275f8573c87c9e124d0d00a10cf2"
+  },
+  "profile": {
+    "rows": 1000,
+    "columns": 10,
+    "column_names": [
+      "Year",
+      "Country",
+      "Avg Temperature (°C)",
+      "CO2 Emissions (Tons/Capita)",
+      "Sea Level Rise (mm)",
+      "Rainfall (mm)",
+      "Population",
+      "Renewable Energy (%)",
+      "Extreme Weather Events",
+      "Forest Area (%)"
+    ],
+    "countries": 15,
+    "year_min": 2000,
+    "year_max": 2023,
+    "exact_duplicate_rows": 0,
+    "unique_country_year": 340,
+    "expected_country_year": 360
+  }
+}

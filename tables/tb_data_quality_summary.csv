@@ -1,0 +1,13 @@
+﻿metrik,nilai
+Jumlah baris,"1,000"
+Jumlah kolom,10
+Sel kosong,0 (0%)
+Duplikat baris persis,0
+Kombinasi negara-tahun unik,340 dari 360
+Kombinasi negara-tahun hilang,20 (5.56%)
+Baris dengan kunci negara-tahun ganda,660
+"Outlier metode IQR (1,5 x IQR)",0
+Outlier metode z-score (|z| > 3),0
+Nilai di luar rentang validasi,0
+Label negara tidak baku,"UK, USA"
+Perubahan skema antarsnapshot,Tidak terdeteksi (satu snapshot)

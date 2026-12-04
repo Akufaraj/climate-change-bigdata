@@ -1,0 +1,101 @@
+{
+  "n_countries": 15,
+  "n_years": 24,
+  "panel_rows": 360,
+  "observed_rows": 340,
+  "missing_rows": 20,
+  "indonesia": {
+    "n_observed": 22,
+    "missing_years": [
+      2013,
+      2017
+    ],
+    "mean_co2": 10.969296536796536,
+    "mean_temp": 18.83970779220779,
+    "co2_first": 13.942857142857141,
+    "co2_last": 12.9,
+    "co2_change": -1.042857142857141,
+    "co2_pct_change": -7.479508196721299,
+    "temp_first": 23.585714285714285,
+    "temp_last": 28.15,
+    "temp_change": 4.564285714285713,
+    "rank_co2_mean": 6,
+    "rank_temp_mean": 13
+  },
+  "correlation": {
+    "n": 22,
+    "r": 0.17568817777318177,
+    "p": 0.4341785224118031,
+    "r2": 0.03086633580926115,
+    "slope": 0.27752997502443816,
+    "intercept": 15.79539919831499,
+    "ci_low": -0.26560086629000085,
+    "ci_high": 0.556110731986176,
+    "spearman_rho": 0.14063824339411166,
+    "spearman_p": 0.5324557599483427
+  },
+  "trend_co2": {
+    "slope": 0.030010344372506104,
+    "p": 0.7534015794879585,
+    "r2": 0.00504677851423521,
+    "spearman_rho": 0.06719367588932806,
+    "spearman_p": 0.7663862209866541
+  },
+  "trend_temp": {
+    "slope": 0.20250522070582389,
+    "p": 0.1697792954086694,
+    "r2": 0.0920894796706977,
+    "spearman_rho": 0.237221133435851,
+    "spearman_p": 0.28778898337215547
+  },
+  "comparison": {
+    "Indonesia": {
+      "mean_co2": 10.969296536796536,
+      "mean_temp": 18.83970779220779,
+      "co2_2000": 13.942857142857141,
+      "co2_2023": 12.9,
+      "co2_pct_change": -7.479508196721299,
+      "temp_change": 4.564285714285713,
+      "rank_co2_mean": 6
+    },
+    "India": {
+      "mean_co2": 10.753695652173915,
+      "mean_temp": 18.954420289855076,
+      "co2_2000": 12.25,
+      "co2_2023": 17.65,
+      "co2_pct_change": 44.08163265306121,
+      "temp_change": 5.649999999999999,
+      "rank_co2_mean": 9
+    },
+    "China": {
+      "mean_co2": 11.313571428571429,
+      "mean_temp": 20.072698412698415,
+      "co2_2000": 6.925000000000001,
+      "co2_2023": 9.333333333333334,
+      "co2_pct_change": 34.77737665463297,
+      "temp_change": -5.100000000000001,
+      "rank_co2_mean": 5
+    },
+    "USA": {
+      "mean_co2": 11.77551948051948,
+      "mean_temp": 19.891244588744588,
+      "co2_2000": 13.040000000000001,
+      "co2_2023": 11.242857142857144,
+      "co2_pct_change": -13.7817703768624,
+      "temp_change": 0.817142857142855,
+      "rank_co2_mean": 2
+    }
+  },
+  "figures": [
+    "fig_01_tren_co2_indonesia.png",
+    "fig_02_tren_suhu_indonesia.png",
+    "fig_03_scatter_co2_suhu_indonesia.png",
+    "fig_04_perbandingan_co2_negara.png",
+    "fig_05_perbandingan_suhu_negara.png",
+    "fig_06_distribusi_variabel.png",
+    "fig_07_heatmap_korelasi.png",
+    "fig_08_boxplot_variabel.png",
+    "fig_09_kelengkapan_panel.png",
+    "fig_10_tahun_teramati.png"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "raw_rows": 1000,
+  "clean_records": 1000,
+  "aggregated_rows": 340,
+  "panel_rows": 360,
+  "panel_observed": 340,
+  "panel_missing": 20,
+  "indonesia_rows": 24,
+  "indonesia_observed": 22,
+  "indonesia_missing_years": [
+    2013,
+    2017
+  ],
+  "r_raw_indonesia": -0.0907,
+  "p_raw_indonesia": 0.439,
+  "r_mean_indonesia": 0.1757,
+  "p_mean_indonesia": 0.4342,
+  "r_median_indonesia": 0.0642,
+  "p_median_indonesia": 0.7764
+}

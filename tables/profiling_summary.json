@@ -1,0 +1,44 @@
+{
+  "rows": 1000,
+  "columns": 10,
+  "countries": 15,
+  "years": [
+    2000,
+    2023
+  ],
+  "exact_duplicates": 0,
+  "unique_keys": 340,
+  "expected_keys": 360,
+  "missing_keys": 20,
+  "duplicate_key_rows": 660,
+  "max_records_per_key": 8,
+  "mean_records_per_key": 2.94,
+  "outliers_iqr": 0,
+  "outliers_z3": 0,
+  "outside_valid_range": 0,
+  "missing_cells": 0,
+  "country_labels": [
+    "Argentina",
+    "Australia",
+    "Brazil",
+    "Canada",
+    "China",
+    "France",
+    "Germany",
+    "India",
+    "Indonesia",
+    "Japan",
+    "Mexico",
+    "Russia",
+    "South Africa",
+    "UK",
+    "USA"
+  ],
+  "abbreviations": [
+    "UK",
+    "USA"
+  ],
+  "population_max_change_pct": 2373.35,
+  "population_max_change_country": "Mexico",
+  "population_max_change_year": 2021
+}

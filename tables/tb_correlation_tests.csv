@@ -1,0 +1,5 @@
+﻿uji,statistik,p_value,n,keterangan
+Pearson (CO2 vs suhu),0.17568817777318177,0.4341785224118031,22,Korelasi linear
+Spearman (CO2 vs suhu),0.14063824339411166,0.5324557599483427,22,"Korelasi peringkat, robust terhadap outlier"
+Regresi linear (slope),0.27752997502443816,0.4341785224118036,22,Perubahan suhu (°C) per 1 ton CO2/kapita
+Regresi linear (R²),0.03086633580926115,0.4341785224118036,22,Proporsi variasi suhu yang dijelaskan CO2

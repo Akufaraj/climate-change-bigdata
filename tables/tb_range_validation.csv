@@ -1,0 +1,9 @@
+﻿variabel,batas_valid_min,batas_valid_max,observasi_min,observasi_max,nilai_di_luar_rentang,status
+avg_temperature_c,-50.0,60.0,5.0,34.9,0,OK
+co2_emissions_tons_per_capita,0.0,100.0,0.5,20.0,0,OK
+sea_level_rise_mm,-500.0,500.0,1.0,5.0,0,OK
+rainfall_mm,0.0,20000.0,501.0,2999.0,0,OK
+population,1.0,2000000000.0,3660891.0,1397016073.0,0,OK
+renewable_energy_pct,0.0,100.0,5.1,50.0,0,OK
+extreme_weather_events,0.0,1000.0,0.0,14.0,0,OK
+forest_area_pct,0.0,100.0,10.1,70.0,0,OK

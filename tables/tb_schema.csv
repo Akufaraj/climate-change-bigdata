@@ -1,0 +1,11 @@
+﻿kolom,tipe_pandas,non_null,null,null_pct,unique,contoh_nilai
+Year,int64,1000,0,0.0,24,2006; 2019; 2014
+Country,str,1000,0,0.0,15,UK; USA; France
+Avg Temperature (°C),float64,1000,0,0.0,292,8.9; 31.0; 33.9
+CO2 Emissions (Tons/Capita),float64,1000,0,0.0,194,9.3; 4.8; 2.8
+Sea Level Rise (mm),float64,1000,0,0.0,41,3.1; 4.2; 2.2
+Rainfall (mm),int64,1000,0,0.0,799,1441; 2407; 1241
+Population,int64,1000,0,0.0,1000,530911230; 107364344; 441101758
+Renewable Energy (%),float64,1000,0,0.0,407,20.4; 49.2; 33.3
+Extreme Weather Events,int64,1000,0,0.0,15,14; 8; 9
+Forest Area (%),float64,1000,0,0.0,473,59.8; 31.0; 35.5

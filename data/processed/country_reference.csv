@@ -1,0 +1,16 @@
+﻿country,country_full,region,income_group,is_asean,is_comparator
+Argentina,Argentina,Amerika Selatan,Upper-middle,False,False
+Australia,Australia,Oseania,High,False,False
+Brazil,Brazil,Amerika Selatan,Upper-middle,False,False
+Canada,Canada,Amerika Utara,High,False,False
+China,China,Asia,Upper-middle,False,True
+France,France,Eropa,High,False,False
+Germany,Germany,Eropa,High,False,False
+India,India,Asia,Lower-middle,False,True
+Indonesia,Indonesia,Asia,Lower-middle,True,True
+Japan,Japan,Asia,High,False,False
+Mexico,Mexico,Amerika Utara,Upper-middle,False,False
+Russia,Russia,Eurasia,Upper-middle,False,False
+South Africa,South Africa,Afrika,Upper-middle,False,False
+UK,United Kingdom,Eropa,High,False,False
+USA,United States,Amerika Utara,High,False,True

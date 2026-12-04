@@ -1,0 +1,11 @@
+﻿kolom,jumlah_missing,persen_missing,status
+year,0,0.0,Lengkap
+country,0,0.0,Lengkap
+avg_temperature_c,0,0.0,Lengkap
+co2_emissions_tons_per_capita,0,0.0,Lengkap
+sea_level_rise_mm,0,0.0,Lengkap
+rainfall_mm,0,0.0,Lengkap
+population,0,0.0,Lengkap
+renewable_energy_pct,0,0.0,Lengkap
+extreme_weather_events,0,0.0,Lengkap
+forest_area_pct,0,0.0,Lengkap
