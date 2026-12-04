@@ -1219,6 +1219,20 @@ def build_story(data: dict) -> list:
             S["Body"],
         )
     )
+    regions = sorted({meta["region"] for meta in config.COUNTRY_META.values()})
+    incomes = sorted({meta["income_group"] for meta in config.COUNTRY_META.values()})
+    story.append(
+        Paragraph(
+            "<b>Kategori dan nilai unik.</b> Kolom <b>country</b> memiliki 15 "
+            "kategori: " + ", ".join(sorted(config.COUNTRY_META)) + ". Kolom "
+            "<b>region</b> mencakup " + ", ".join(regions) + ", sedangkan "
+            "<b>income_group</b> mencakup " + ", ".join(incomes) + ". Penanda "
+            "boolean <b>is_asean</b> dan <b>is_comparator</b> bernilai Ya/Tidak. "
+            "Rincian satuan dan kategori juga tersedia di "
+            "<b>docs/data_dictionary.md</b>.",
+            S["Body"],
+        )
+    )
     story.append(PageBreak())
 
     # ------------------------------------------------------------------
