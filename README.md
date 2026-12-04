@@ -158,9 +158,10 @@ Setiap tahap juga dapat dijalankan terpisah, misalnya `python -m src.eda`.
 Tag rilis tugas: **`tugas-2`**
 
 - Repositori: <https://github.com/Akufaraj/climate-change-bigdata>
-- Release: <https://github.com/Akufaraj/climate-change-bigdata/releases/tag/tugas-2>
+- Tag: <https://github.com/Akufaraj/climate-change-bigdata/tree/tugas-2>
+- Release (bila dibuat): <https://github.com/Akufaraj/climate-change-bigdata/releases/tag/tugas-2>
 
-Seluruh anggota kelompok menggunakan URL release yang sama.
+Seluruh anggota kelompok menggunakan URL tag/release yang sama.
 
 ## Kontribusi
 
