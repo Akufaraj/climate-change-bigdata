@@ -1,0 +1,9 @@
+﻿feature,label,coef_standardized,abs_coef,rank
+forest_area_pct,Luas hutan,-0.49416163789243234,0.49416163789243234,1
+co2_emissions_tons_per_capita,Emisi CO2 per kapita,-0.24966417033434224,0.24966417033434224,2
+temp_anomaly_c,Anomali suhu tahun berjalan,0.22782869313464255,0.22782869313464255,3
+sea_level_rise_mm,Kenaikan muka laut,0.1951511353698677,0.1951511353698677,4
+rainfall_mm,Curah hujan,0.1514718212579826,0.1514718212579826,5
+extreme_weather_events,Kejadian cuaca ekstrem,-0.1513703284683358,0.1513703284683358,6
+renewable_energy_pct,Pangsa energi terbarukan,0.07704442604154328,0.07704442604154328,7
+log_population,Log populasi,-0.01675786791987554,0.01675786791987554,8
