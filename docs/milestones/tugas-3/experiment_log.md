@@ -43,9 +43,9 @@ pada Panel Iklim 15 Negara (2000–2023)
 | SHA-256 panel | `28a06c99e0d7f7ec582c86a84d646629aaac972a23e735026f78a9c51488489f` |
 | SHA-256 data mentah | `32e1c4fb71964d68add91c1c5cfe855f0c6b275f8573c87c9e124d0d00a10cf2` |
 
-Berkas `data/processed/ispu_jakarta_clean.csv` tidak digunakan karena tidak
-terdokumentasi di Tugas 2 dan tidak relevan dengan panel iklim. Berkas dibiarkan
-apa adanya.
+Berkas sisa topik lama `data/processed/ispu_jakarta_clean.csv` tidak digunakan
+karena tidak terdokumentasi di Tugas 2 dan tidak relevan dengan panel iklim;
+berkas tersebut telah dihapus saat integrasi proyek final.
 
 ## 3. Feature Engineering
 

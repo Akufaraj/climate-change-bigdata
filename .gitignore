@@ -6,3 +6,9 @@ venv/
 .DS_Store
 *.xlsx~
 task-3-lms.pdf
+task-4-lms.pdf
+task-*-lms.pdf
+article/*.aux
+article/*.log
+article/*.out
+article/*.toc

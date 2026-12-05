@@ -151,6 +151,7 @@ def ensure_dirs() -> None:
 
 
 def save_csv(df, path: Path, **kwargs) -> None:
-    """Simpan CSV dengan encoding yang ramah Excel dan tanpa indeks."""
+    """Simpan CSV dengan encoding yang ramah Excel, LF konsisten, dan tanpa indeks."""
     path.parent.mkdir(parents=True, exist_ok=True)
+    kwargs.setdefault("lineterminator", "\n")
     df.to_csv(path, index=False, encoding="utf-8-sig", **kwargs)

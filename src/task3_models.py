@@ -326,9 +326,13 @@ def paired_tests(predictions: pd.DataFrame, split_name: str) -> pd.DataFrame:
                 "wilcoxon_statistic": float(statistic),
                 "p_value": float(p_value),
                 "interpretasi": (
-                    "Ridge lebih baik (error absolut lebih kecil)"
-                    if diff.median() < 0
-                    else "Ridge tidak lebih baik"
+                    "Ridge lebih baik secara signifikan (p < 0,05)"
+                    if (p_value < 0.05 and diff.median() < 0)
+                    else (
+                        "Baseline lebih baik secara signifikan (p < 0,05)"
+                        if (p_value < 0.05 and diff.median() > 0)
+                        else "Tidak berbeda signifikan (p >= 0,05)"
+                    )
                 ),
             }
         )

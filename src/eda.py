@@ -658,6 +658,7 @@ def main() -> dict:
     corr_matrix.to_csv(
         config.TABLE_DIR / "tb_correlation_matrix_indonesia.csv",
         encoding="utf-8-sig",
+        lineterminator="\n",
     )
 
     # Gambar

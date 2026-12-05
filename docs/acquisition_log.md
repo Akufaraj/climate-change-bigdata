@@ -9,7 +9,7 @@
 | **Lisensi** | Community Data License Agreement |
 | **Versi** | 1.0 |
 | **Tanggal akses** | 2026-12-04 |
-| **Waktu akses (UTC)** | 2026-12-04T15:05:57+00:00 |
+| **Waktu akses (UTC)** | 2026-12-05T09:06:02+00:00 |
 | **Nama berkas** | `climate_change_dataset.csv` |
 | **Ukuran berkas** | 53,208 byte |
 | **SHA-256** | `32e1c4fb71964d68add91c1c5cfe855f0c6b275f8573c87c9e124d0d00a10cf2` |

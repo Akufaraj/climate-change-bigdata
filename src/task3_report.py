@@ -539,10 +539,9 @@ def data_section(story: list, assets: dict) -> None:
     story.append(Spacer(1, 5))
     story.append(
         p(
-            "Berkas <font name='DejaVu'>data/processed/ispu_jakarta_clean.csv</font> yang ada di "
-            "repositori tidak digunakan karena tidak termasuk dokumentasi Tugas 2 "
-            "dan tidak relevan dengan panel iklim. Berkas tersebut dibiarkan apa "
-            "adanya agar hasil Tugas 1–2 tidak terganggu.",
+            "Berkas sisa topik lama (<font name='DejaVu'>data/processed/ispu_jakarta_clean.csv</font>) "
+            "tidak digunakan pada eksperimen Tugas 3 dan telah dibersihkan pada tahap "
+            "integrasi proyek final karena tidak relevan dengan panel iklim.",
             "BodySmall",
         )
     )
