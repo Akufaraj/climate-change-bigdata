@@ -1,0 +1,4 @@
+﻿split,n,negara,tahun_target_awal,tahun_target_akhir,share_pct,mean_target,std_target
+train,221,15,2001,2017,72.22,-0.2665,6.1436
+validation,41,15,2018,2020,13.4,0.4008,6.782
+test,44,15,2021,2023,14.38,1.0378,5.8092

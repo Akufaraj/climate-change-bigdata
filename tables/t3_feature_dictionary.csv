@@ -1,0 +1,10 @@
+﻿nama_kolom,label,satuan,peran,sumber,transformasi,missing
+temp_anomaly_c,Anomali suhu tahun berjalan,°C,fitur (lag 0),avg_temperature_c,suhu - rata-rata negara 2000-2004,tidak ada pada dataset modeling
+co2_emissions_tons_per_capita,Emisi CO2 per kapita,ton CO2/kapita,fitur,co2_emissions_tons_per_capita,nilai panel Tugas 2 (agregasi mean),tidak ada pada dataset modeling
+renewable_energy_pct,Pangsa energi terbarukan,%,fitur,renewable_energy_pct,nilai panel Tugas 2 (agregasi mean),tidak ada pada dataset modeling
+forest_area_pct,Luas hutan,%,fitur,forest_area_pct,nilai panel Tugas 2 (agregasi mean),tidak ada pada dataset modeling
+rainfall_mm,Curah hujan,mm/tahun,fitur,rainfall_mm,nilai panel Tugas 2 (agregasi mean),tidak ada pada dataset modeling
+sea_level_rise_mm,Kenaikan muka laut,mm,fitur,sea_level_rise_mm,nilai panel Tugas 2 (agregasi mean),tidak ada pada dataset modeling
+extreme_weather_events,Kejadian cuaca ekstrem,kejadian/tahun,fitur,extreme_weather_events,nilai panel Tugas 2 (agregasi mean),tidak ada pada dataset modeling
+log_population,Log populasi,log(jiwa),fitur,population,log natural dari population,tidak ada pada dataset modeling
+target_temp_anomaly_next,Anomali suhu tahun berikutnya,°C,target,temp_anomaly_c,"nilai t+1, hanya pasangan tahun berurutan",baris tanpa t+1 berurutan tidak dipakai
